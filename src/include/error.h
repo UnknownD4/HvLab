@@ -1,0 +1,9 @@
+#pragma once
+
+enum { 
+    ERROR_INVALID_PARAM = 1,
+    ERROR_BUFFER_TOO_SMALL = 2, 
+    ERROR_OUT_OF_MEMORY = 3,
+    ERROR_ITEM_NOT_FOUND = 4,
+    ERROR_OUT_OF_BOUNDS = 5,
+};

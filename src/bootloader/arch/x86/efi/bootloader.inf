@@ -1,0 +1,25 @@
+## @file
+#  bootloader - UEFI bootloader module (EDK II build system)
+#
+#  NOTE: This project intentionally does NOT carry local UEFI headers.
+#  All UEFI headers come from the edk2 git repository via [Packages].
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = bootloader
+  FILE_GUID                      = b88a1405-388e-44c1-8479-3da15c835204
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  bootloader.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
